@@ -1,5 +1,5 @@
 ---
-title: "Samsung Galaxy S26 Ultra (SM-S948B): Local Privilege Escalation"
+title: "Samsung Galaxy S26 Ultra (SM-S948B): Local Privilege Escalation to `root`"
 description: "This post details how to get `root` on newer Samsung phones where unlocking the bootloader is no longer an option."
 date: 2026-09-01
 tags:
@@ -13,8 +13,6 @@ type: blog
 ---
 
 ## Introduction
-
-**WIP:** Place-holder blog post which I will complete in due course.
 
 Getting `root` on newer Samsung devices is no longer easy since Samsung have removed the option to unlock the bootloader, however there are ways around this.
 
