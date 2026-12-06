@@ -7,6 +7,7 @@ tags:
   - Linux
   - Kernel
 type: blog
+draft: true
 ---
 
 ## Introduction

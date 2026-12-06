@@ -42,10 +42,13 @@ body {
   font-family: "Space Grotesk", "SpaceGrotesk", "Alegreya", "Newsreader", "Vollkorn", sans-serif;
   font-feature-settings: "onum";
   font-optical-sizing: auto;
-  line-height: 1.4;
+  /* font-size: 1.108em; */
+  font-size: 1.08em;
+  /* line-height: 1.4; */
+
 }
 
-@media (min-width: 480px) { 
+/* @media (min-width: 480px) { 
   .content {
     font-size: var(--step-0);
   }
@@ -56,7 +59,7 @@ body {
   .content {
     font-size: var(--step--1);
   }
-}
+} */
 
 .content code:not(.code-block code) {
   /* color: #c97c2e; */
